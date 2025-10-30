@@ -1,0 +1,114 @@
+.flex{
+    display: flex;
+}
+
+.margem-cima{
+    margin-top: 10vh;
+}
+
+.titulo{
+    font-size: 2rem;
+    color: dodgerblue;
+    text-align: center;
+}
+
+.justificar{
+    text-align: justify;
+    font-size: 1.2rem;
+    line-height: 4vh;
+}
+
+.menu{
+     height: 15vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 5px;
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+main{
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+body{
+ margin: 0;
+ padding: 0;
+    
+}
+
+header nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;  
+    font-size: 1.5rem;  
+    color: white;
+}
+
+header nav ul :hover{
+    background: #04C4D9;
+    color: black;
+    border-radius: 10px;
+    
+}
+
+header{
+       background: #0E4473;
+}
+
+
+header nav ul li{
+ margin-left: 2vw;
+margin-right: 2vw;
+}
+
+#logo{
+    max-width: 100px;
+}
+
+#banner{ 
+    width: 100%;
+}
+
+#arena img{
+    max-width: 400px;
+}
+
+#sobre{
+    
+}
+
+#sobre-texto h1{
+text-align: center;
+margin-bottom: 2vw;
+}
+
+#sobre-texto{
+    margin: 2vw;
+}
+
+#arena img{
+    border-radius: 10px;
+    margin-left: 7vw;
+}
+
+    .metade{
+width: 50%;
+    }
+
+#img-evo img{
+    border-radius: 10px;
+    width: 100%;
+}
+
+#img-evo{
+    width: 50%;
+}
+
+#texto-evo{
+    margin-left: 4vw;
+}
+
